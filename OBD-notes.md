@@ -8,3 +8,8 @@ The following PIDs so far seem pre-5th gen:
 - 2129: RAV4_FLI_VOL
 - 2151: RAV4_PREV_TRIP_DST, RAV4_VVTOT, RAV4_EOT
 - 2185: RAV4_GEAR
+
+Other potential pre-5th gen pids include:
+
+- 213C: Injected volume, 2 byte value at offset 0, mul 2.047 div 65535
+- 2121: bit 18? cruise control active
