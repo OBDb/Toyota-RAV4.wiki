@@ -4,6 +4,7 @@ Welcome to the Toyota-RAV4 wiki!
 
 The following PIDs so far seem pre-5th gen:
 
+- 2103: RAV4_TS_*
 - 2129: RAV4_FLI_VOL
 - 2151: RAV4_PREV_TRIP_DST, RAV4_VVTOT, RAV4_EOT
 - 2185: RAV4_GEAR
